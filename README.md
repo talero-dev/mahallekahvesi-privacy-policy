@@ -1,8 +1,8 @@
 # Privacy Policy — Mahalle Kahvesi: Okey Batak
 
-- **Last updated:** December 2, 2026
-- **Developer:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-- **Contact:** talero.dev@gmail.com
+**Last updated:** November 10, 2026
+**Developer:** Talero
+**Contact:** talero.dev@gmail.com
 
 This policy applies to the Android application **Mahalle Kahvesi: Okey Batak**
 (package `com.talero.mahallekahvesi`).
@@ -87,9 +87,6 @@ kind, and no betting or gambling element. Points exist only to decide the outcom
   rights of access, correction, deletion and objection. We hold no record about you, so such
   requests are best directed to Google through the links above; you are nonetheless welcome to write
   to us at talero.dev@gmail.com.
-- **GDPR and UK GDPR:** Talero Apps is established in Georgia, outside the EU, the EEA and the UK.
-  It has not designated a representative under Article 27 of the GDPR or of the UK GDPR; you can
-  contact Talero Apps directly at talero.dev@gmail.com.
 
 ## Retention
 
@@ -107,21 +104,16 @@ announced in the app.
 
 ## Contact
 
-- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-- **Registration:** registered in the Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501
-- **Location:** Tbilisi, Georgia
-- **Postal address:** available on request at talero.dev@gmail.com
-- **Privacy contact:** talero.dev@gmail.com
-
-Messages you send us by e-mail are handled by Talero Apps in Georgia.
+**Data controller:** Talero
+**Privacy contact:** talero.dev@gmail.com
 
 ---
 
 # Gizlilik Politikası (Türkçe) — Mahalle Kahvesi: Okey Batak
 
-- **Son güncelleme:** 2 Aralık 2026
-- **Geliştirici:** Talero Apps ticari adıyla faaliyet gösteren Individual Entrepreneur LEU KRASOUSKI
-- **İletişim:** talero.dev@gmail.com
+**Son güncelleme:** 10 Kasım 2026
+**Geliştirici:** Talero
+**İletişim:** talero.dev@gmail.com
 
 Bu politika, **Mahalle Kahvesi: Okey Batak** (paket adı `com.talero.mahallekahvesi`) Android
 uygulaması için geçerlidir.
@@ -206,9 +198,6 @@ Uygulamada gerçek para, uygulama içi satın alma, jeton, çip veya herhangi bi
   düzeltme, silme ve itiraz haklarına sahip olabilirsin. Bizde sana ait bir kayıt bulunmadığı için
   bu talepleri doğrudan yukarıdaki Google bağlantıları üzerinden de iletebilirsin; yine de
   talero.dev@gmail.com adresinden bize yazabilirsin.
-- **GDPR ve UK GDPR:** Talero Apps, AB, AEA ve Birleşik Krallık dışında, Gürcistan'da yerleşiktir.
-  GDPR'ın veya UK GDPR'ın 27. maddesi uyarınca bir temsilci atanmamıştır; bize doğrudan
-  talero.dev@gmail.com adresinden ulaşabilirsin.
 
 ## Verilerin saklanması
 
@@ -227,10 +216,5 @@ uygulama içinde bildirilir.
 
 ## İletişim
 
-- **Veri sorumlusu:** Talero Apps ticari adıyla faaliyet gösteren Individual Entrepreneur LEU KRASOUSKI
-- **Sicil:** Gürcistan Girişimciler Sicili'ne (Ulusal Kamu Sicili Ajansı) kayıtlı, sicil (tanımlama) numarası 306553501
-- **Konum:** Tiflis, Gürcistan
-- **Posta adresi:** talero.dev@gmail.com adresinden talep edilmesi hâlinde paylaşılır
-- **Gizlilik iletişimi:** talero.dev@gmail.com
-
-Bize e-postayla gönderdiğin mesajlar, Gürcistan'da Talero Apps tarafından işlenir.
+**Veri sorumlusu:** Talero
+**Gizlilik iletişimi:** talero.dev@gmail.com
