@@ -1,8 +1,8 @@
 # Privacy Policy — Mahalle Kahvesi: Okey Batak
 
-**Last updated:** December 2, 2026
-**Developer:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-**Contact:** talero.dev@gmail.com
+- **Last updated:** December 2, 2026
+- **Developer:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
+- **Contact:** talero.dev@gmail.com
 
 This policy applies to the Android application **Mahalle Kahvesi: Okey Batak**
 (package `com.talero.mahallekahvesi`).
@@ -119,9 +119,9 @@ Messages you send us by e-mail are handled by Talero Apps in Georgia.
 
 # Gizlilik Politikası (Türkçe) — Mahalle Kahvesi: Okey Batak
 
-**Son güncelleme:** 2 Aralık 2026
-**Geliştirici:** Talero Apps ticari adıyla faaliyet gösteren Individual Entrepreneur LEU KRASOUSKI
-**İletişim:** talero.dev@gmail.com
+- **Son güncelleme:** 2 Aralık 2026
+- **Geliştirici:** Talero Apps ticari adıyla faaliyet gösteren Individual Entrepreneur LEU KRASOUSKI
+- **İletişim:** talero.dev@gmail.com
 
 Bu politika, **Mahalle Kahvesi: Okey Batak** (paket adı `com.talero.mahallekahvesi`) Android
 uygulaması için geçerlidir.
@@ -228,7 +228,7 @@ uygulama içinde bildirilir.
 ## İletişim
 
 - **Veri sorumlusu:** Talero Apps ticari adıyla faaliyet gösteren Individual Entrepreneur LEU KRASOUSKI
-- **Sicil:** Gürcistan Girişimciler Sicili'ne (Ulusal Kamu Sicili Ajansı) kayıtlı, kimlik numarası 306553501
+- **Sicil:** Gürcistan Girişimciler Sicili'ne (Ulusal Kamu Sicili Ajansı) kayıtlı, sicil (tanımlama) numarası 306553501
 - **Konum:** Tiflis, Gürcistan
 - **Posta adresi:** talero.dev@gmail.com adresinden talep edilmesi hâlinde paylaşılır
 - **Gizlilik iletişimi:** talero.dev@gmail.com
