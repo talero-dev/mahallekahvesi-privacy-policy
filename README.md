@@ -1,8 +1,8 @@
 # Privacy Policy — Mahalle Kahvesi: Okey Batak
 
-**Last updated:** November 10, 2026
-**Developer:** Talero
-**Contact:** talero.dev@gmail.com
+- **Last updated:** December 3, 2026
+- **Developer:** Leu Krasouski, trading as Talero Apps
+- **Contact:** talero.dev@gmail.com
 
 This policy applies to the Android application **Mahalle Kahvesi: Okey Batak**
 (package `com.talero.mahallekahvesi`).
@@ -87,6 +87,12 @@ kind, and no betting or gambling element. Points exist only to decide the outcom
   rights of access, correction, deletion and objection. We hold no record about you, so such
   requests are best directed to Google through the links above; you are nonetheless welcome to write
   to us at talero.dev@gmail.com.
+- **GDPR:** The data controller is established in the European Union (Poland), so no EU
+  representative under Article 27 of the GDPR is needed. You can lodge a complaint with the Polish
+  supervisory authority, the President of the Personal Data Protection Office (Prezes Urzędu Ochrony
+  Danych Osobowych, UODO, <https://uodo.gov.pl>), or with the supervisory authority of your own
+  EU/EEA country. No representative has been appointed under Article 27 of the UK GDPR; you can
+  contact us directly at talero.dev@gmail.com.
 
 ## Retention
 
@@ -104,16 +110,17 @@ announced in the app.
 
 ## Contact
 
-**Data controller:** Talero
-**Privacy contact:** talero.dev@gmail.com
+- **Data controller:** Leu Krasouski, trading as Talero Apps
+- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+- **Privacy contact:** talero.dev@gmail.com
 
 ---
 
 # Gizlilik Politikası (Türkçe) — Mahalle Kahvesi: Okey Batak
 
-**Son güncelleme:** 10 Kasım 2026
-**Geliştirici:** Talero
-**İletişim:** talero.dev@gmail.com
+- **Son güncelleme:** 3 Aralık 2026
+- **Geliştirici:** Leu Krasouski (ticari adı Talero Apps)
+- **İletişim:** talero.dev@gmail.com
 
 Bu politika, **Mahalle Kahvesi: Okey Batak** (paket adı `com.talero.mahallekahvesi`) Android
 uygulaması için geçerlidir.
@@ -198,6 +205,12 @@ Uygulamada gerçek para, uygulama içi satın alma, jeton, çip veya herhangi bi
   düzeltme, silme ve itiraz haklarına sahip olabilirsin. Bizde sana ait bir kayıt bulunmadığı için
   bu talepleri doğrudan yukarıdaki Google bağlantıları üzerinden de iletebilirsin; yine de
   talero.dev@gmail.com adresinden bize yazabilirsin.
+- **GDPR:** Veri sorumlusu Avrupa Birliği'nde (Polonya) yerleşiktir; bu nedenle GDPR'ın 27. maddesi
+  uyarınca bir AB temsilcisi atanmasına gerek yoktur. Şikâyetini Polonya denetim makamı olan
+  Kişisel Verileri Koruma Dairesi Başkanı'na (Prezes Urzędu Ochrony Danych Osobowych, UODO,
+  <https://uodo.gov.pl>) ya da kendi AB/AEA ülkendeki denetim makamına iletebilirsin.
+  UK GDPR'ın 27. maddesi uyarınca bir temsilci atanmamıştır; bize doğrudan talero.dev@gmail.com
+  adresinden ulaşabilirsin.
 
 ## Verilerin saklanması
 
@@ -216,5 +229,6 @@ uygulama içinde bildirilir.
 
 ## İletişim
 
-**Veri sorumlusu:** Talero
-**Gizlilik iletişimi:** talero.dev@gmail.com
+- **Veri sorumlusu:** Leu Krasouski (ticari adı Talero Apps)
+- **Konum:** Varşova, Polonya (posta adresi talero.dev@gmail.com adresinden talep üzerine paylaşılır)
+- **Gizlilik iletişimi:** talero.dev@gmail.com
