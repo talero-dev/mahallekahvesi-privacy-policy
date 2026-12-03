@@ -1,7 +1,7 @@
 # Privacy Policy — Mahalle Kahvesi: Okey Batak
 
 - **Last updated:** December 3, 2026
-- **Developer:** Leu Krasouski, trading as Talero Apps
+- **Developer:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
 - **Contact:** talero.dev@gmail.com
 
 This policy applies to the Android application **Mahalle Kahvesi: Okey Batak**
@@ -110,8 +110,8 @@ announced in the app.
 
 ## Contact
 
-- **Data controller:** Leu Krasouski, trading as Talero Apps
-- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+- **Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
+- **Location:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland
 - **Privacy contact:** talero.dev@gmail.com
 
 ---
@@ -119,7 +119,7 @@ announced in the app.
 # Gizlilik Politikası (Türkçe) — Mahalle Kahvesi: Okey Batak
 
 - **Son güncelleme:** 3 Aralık 2026
-- **Geliştirici:** Leu Krasouski (ticari adı Talero Apps)
+- **Geliştirici:** Leu Krasouski (ticari adı Talero Apps; Polonya'da kayıtlı şahıs işletmesi, NIP 9522253012, REGON 527911009)
 - **İletişim:** talero.dev@gmail.com
 
 Bu politika, **Mahalle Kahvesi: Okey Batak** (paket adı `com.talero.mahallekahvesi`) Android
@@ -229,6 +229,6 @@ uygulama içinde bildirilir.
 
 ## İletişim
 
-- **Veri sorumlusu:** Leu Krasouski (ticari adı Talero Apps)
-- **Konum:** Varşova, Polonya (posta adresi talero.dev@gmail.com adresinden talep üzerine paylaşılır)
+- **Veri sorumlusu:** Leu Krasouski (ticari adı Talero Apps; Polonya'da kayıtlı şahıs işletmesi, NIP 9522253012, REGON 527911009)
+- **Konum:** ul. Mieczysława Pożaryskiego 65, 04-632 Varşova, Polonya
 - **Gizlilik iletişimi:** talero.dev@gmail.com
